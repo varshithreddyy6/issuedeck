@@ -1,0 +1,128 @@
+/* ============================================================
+   IssueDeck design tokens
+   A coherent color, spacing, radius, shadow and type scale.
+   ============================================================ */
+
+:root {
+  /* Brand & accent */
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+
+  /* Neutrals (slate) */
+  --color-slate-25: #fbfcfd;
+  --color-slate-50: #f6f8fa;
+  --color-slate-100: #eef1f5;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #0b1220;
+
+  /* Semantic */
+  --color-bg: var(--color-slate-50);
+  --color-surface: #ffffff;
+  --color-surface-alt: var(--color-slate-25);
+  --color-border: var(--color-slate-200);
+  --color-border-strong: var(--color-slate-300);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-600);
+  --color-text-muted: var(--color-slate-500);
+  --color-text-inverse: #ffffff;
+
+  /* Status */
+  --color-status-open-bg: #e0f2fe;
+  --color-status-open-fg: #0369a1;
+  --color-status-progress-bg: #fef3c7;
+  --color-status-progress-fg: #b45309;
+  --color-status-review-bg: #ede9fe;
+  --color-status-review-fg: #6d28d9;
+  --color-status-done-bg: #d1fae5;
+  --color-status-done-fg: #047857;
+
+  /* Priority */
+  --color-priority-low-bg: var(--color-slate-100);
+  --color-priority-low-fg: var(--color-slate-600);
+  --color-priority-medium-bg: var(--color-primary-50);
+  --color-priority-medium-fg: var(--color-primary-700);
+  --color-priority-high-bg: #ffedd5;
+  --color-priority-high-fg: #c2410c;
+  --color-priority-urgent-bg: #fee2e2;
+  --color-priority-urgent-fg: #b91c1c;
+
+  /* Type */
+  --color-danger-fg: #b91c1c;
+  --color-danger-bg: #fee2e2;
+  --color-success-fg: #047857;
+  --color-success-bg: #d1fae5;
+  --color-warning-fg: #b45309;
+  --color-warning-bg: #fef3c7;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.125rem;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* Spacing (4px scale) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 13px;
+  --radius-xl: 18px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12), 0 4px 8px rgba(15, 23, 42, 0.06);
+  --shadow-focus: 0 0 0 3px rgba(99, 102, 241, 0.35);
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 64px;
+  --content-max: 1160px;
+
+  /* Motion */
+  --transition-fast: 120ms ease;
+  --transition-base: 180ms ease;
+}
