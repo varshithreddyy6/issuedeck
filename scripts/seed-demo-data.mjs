@@ -138,7 +138,7 @@ async function main() {
   console.log(`Seeding demo data against ${BASE}`);
   const alice = await ensureUser(
     'Varshith Reddy',
-    'varshithreddyy6@gmail.com',
+    'varshith.demo@example.com',
     'SecurePass123',
   );
   const bob = await ensureUser('Arushi Sharma', 'arushi@example.com', 'TestPass123');

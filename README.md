@@ -120,7 +120,7 @@ deadline. The result is a product-shaped application rather than a tutorial CRUD
 | Validation | **Zod** (server) + mirrored TS validators (client) | Input validation at both ends |
 | Auth | **jsonwebtoken** + **bcryptjs** | JWT sessions, password hashing |
 | Security | **helmet**, **cors**, **express-rate-limit** | Headers, CORS (strict allow-list in production; permissive in dev), throttling |
-| Testing | **Vitest** + **Supertest** | 56 backend API tests against real MongoDB |
+| Testing | **Vitest** + **Supertest** | 68 backend API tests against real MongoDB |
 | Testing | **Vitest** + **React Testing Library** | 24 frontend component/interaction tests |
 | Testing | **Playwright (Chromium)** | 17-step E2E walkthrough + screenshots |
 | Tooling | **tsx**, **tsc** | Dev runner, strict type-checking, builds |
@@ -285,7 +285,7 @@ then set `MONGODB_URI` in `server/.env` to your Atlas connection string.
 | Command | Where | Purpose |
 |---|---|---|
 | `npm run dev` | server / client | dev servers with hot reload |
-| `npm test` | server | 56 API tests (Vitest + Supertest) |
+| `npm test` | server | 68 API tests (Vitest + Supertest) |
 | `npm test` | client | 24 UI tests (Vitest + Testing Library) |
 | `npm run build` | server / client | production build (`tsc` + `vite build`) |
 | `npm run typecheck` | server / client | strict TypeScript check |
@@ -298,7 +298,7 @@ then set `MONGODB_URI` in `server/.env` to your Atlas connection string.
 
 | Email | Password |
 |---|---|
-| `varshithreddyy6@gmail.com` | `SecurePass123` |
+| `varshith.demo@example.com` | `SecurePass123` |
 | `arushi@example.com` | `TestPass123` |
 
 These are local demo accounts for evaluation convenience only.

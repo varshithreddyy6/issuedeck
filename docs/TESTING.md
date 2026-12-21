@@ -122,7 +122,7 @@ deliberately by check 3 (invalid credentials).
 | Type safety | `npx tsc --noEmit` on both projects | clean |
 | Frontend ↔ backend | Vite proxy `/api` → Express, full UI walkthrough | working |
 | Responsive UI | 390×844 mobile viewport walkthrough | drawer nav, stacked grids, no overflow |
-| Security checks | no secrets in repo (`.env` git-ignored), password never serialized, generic login errors, rate limit 429 verified in dev, CORS rejects foreign origins | as designed |
+| Security checks | no real secrets committed (.env ignored), passwords never serialized, generic login errors, rate limit 429 verified in development, production CORS withholds headers for untrusted origins while authentication remains enforced | verified as documented |
 
 ## 3. Bugs found and fixed (real debugging record)
 

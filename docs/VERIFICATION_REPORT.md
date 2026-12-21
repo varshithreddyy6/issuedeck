@@ -92,41 +92,49 @@ preview URL after the CORS fix. Docker compose files provided but untested
 
 ## G. Repository status
 
-Local git repository (`main`, 13 commits, clean tree), authored as
-VARSHITH REDDY. **Public GitHub publication: INCOMPLETE — blocked on GitHub
-authentication.** Verified 2026-12-21: no credentials in any channel (no
-`gh` CLI login, no `~/.netrc`/`~/.git-credentials`/`~/.ssh` keys, no env
-tokens in any process, no platform GitHub connector available). `git@github.com`
-probe → `Permission denied (publickey)`. Publishing steps are prepared in
-`PUBLISH_TO_GITHUB.md`; the README currently carries a clearly-marked
-placeholder URL to be replaced with the actual repository URL at publication.
-The repository will be created under whatever account the authenticated
-credential resolves to (verified at publish time, not assumed).
+The clean submission repository is on the `main` branch.
+
+Public GitHub repository: https://github.com/varshithreddyy6/issuedeck
+
+- Visibility: Public.
+- Publication: successful on 2026-12-21.
+- Initial commit: `8fd02bc` (`chore: prepare IssueDeck assessment submission`).
+- The initial push uploaded 124 files and established `origin/main` tracking.
+- The clean submission copy has a new Git history; it does not include the earlier sandbox development history.
 
 ## H. Remaining issues / limitations
 
-1. **Code0 sign-in required** (user action in the 8484 VS Code preview) → then
-   5 activities + `docs/CODE0_USAGE.md` completion. ~1 session of work.
-2. **GitHub authentication required** (user action) → then publication,
-   placeholder URL swap, public-access verification. ~15 min of work.
-3. Docker compose untested (no Docker available) — documented in README.
-4. Screenshots are from local runs (no external deployment) — stated in README.
+1. **Code0 requirement incomplete:** 0 of the required 5 genuine AI-assisted development activities have been completed. The extension was installed and activated, but its assistant remained gated on authentication. See `docs/CODE0_USAGE.md`.
+2. **Windows test execution limitation:** Windows Application Control blocked the Rollup native module. The Windows backend test suite and frontend production build could not be completed.
+3. **Windows runtime not verified:** MongoDB was not installed during the final Windows copy checks, and a full-stack Windows walkthrough was not performed.
+4. Docker Compose was not tested in the original development environment because Docker was unavailable.
+5. No hosted live demo is included.
 
 ## I. Final readiness assessment
 
 | Requirement | Status |
 |---|---|
-| Full-stack MERN application | ✅ complete |
-| Validation & error handling | ✅ complete |
-| Tests executed and passing (109 checks) | ✅ complete |
-| Professional documentation | ✅ complete |
-| Genuine screenshots | ✅ complete (12 + 6 evidence PNGs) |
-| Production CORS hardening | ✅ complete & verified |
-| Secrets hygiene | ✅ verified clean |
-| Code0 5 genuine activities | ⏳ blocked on sign-in (see E) |
-| Public GitHub repository | ⏳ blocked on auth (see G) |
-| Submission email | ✅ ready-to-send (not sent, per instruction) |
+| Full-stack MERN application | Implemented in the development environment |
+| Validation and error handling | Implemented and covered by recorded tests |
+| Linux development-environment automated checks | 109 recorded passing checks: 68 backend, 24 frontend, 17 E2E |
+| Windows backend and frontend TypeScript checks | Passed |
+| Windows backend TypeScript build | Passed |
+| Windows backend tests and frontend production build | Blocked by Windows Application Control |
+| Professional documentation and screenshots | Included |
+| Production CORS hardening | Implemented and covered by recorded regression tests |
+| Code0 five genuine activities | Incomplete (0/5) |
+| Public GitHub repository | Published |
+| Submission email | Not sent |
 
-Everything achievable without the two authentications is complete and
-verified. The two outstanding items are user-authentication actions; all
-follow-on work for each is prepared and will execute immediately after.
+## J. Additional Windows copy verification (2026-12-21)
+
+The clean submission copy was checked on Windows using Node.js 24.19.0 and npm 11.17.0.
+
+- Backend TypeScript typecheck: passed.
+- Frontend TypeScript typecheck: passed.
+- Backend TypeScript production compilation: passed.
+- Backend Vitest startup: blocked before tests ran because Windows Application Control blocked `rollup.win32-x64-msvc.node` (`ERR_DLOPEN_FAILED`).
+- Frontend production build: blocked by the same Rollup native-module restriction.
+- MongoDB was uninstalled before this verification, so a Windows full-stack runtime test was not performed.
+
+The Linux test results documented in sections A-F are results from the original development environment. They should not be interpreted as Windows test results.

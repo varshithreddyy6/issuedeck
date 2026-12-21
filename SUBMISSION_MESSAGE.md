@@ -1,57 +1,30 @@
-# Submission Message â€” IssueDeck (Software Developer Intern, Frigga Cloud Labs)
+# Submission Message - IssueDeck (Software Developer Intern, Frigga Cloud Labs)
 
-> **Status:** READY TO SEND pending final URL/credential updates after the two
-> authentication actions (CodeZero sign-in â†’ 5 recorded activities; GitHub
-> auth â†’ publication + real URL below). This message has NOT been sent to
-> Frigga Cloud Labs from this environment â€” it will only be sent with the
-> developer's explicit authorization.
+> **Status:** The public GitHub repository has been published. The required Code0 development activities remain incomplete and are disclosed below. This message has not been sent.
 
 ---
 
-**Subject:** Software Developer Intern â€” Technical Assessment Submission (IssueDeck) â€” VARSHITH REDDY
+**Subject:** Software Developer Intern - Technical Assessment Submission (IssueDeck) - VARSHITH REDDY
 
 Dear Arushi Sharma,
 
-Thank you for the opportunity to complete the technical assessment for the
-Software Developer Intern position at Frigga Cloud Labs. I am pleased to
-submit my project, **IssueDeck**.
+Thank you for the opportunity to complete the technical assessment for the Software Developer Intern position at Frigga Cloud Labs. I am pleased to submit my project, **IssueDeck**.
 
 **GitHub repository:** https://github.com/varshithreddyy6/issuedeck
-*(public â€” please replace with the live URL after publishing)*
 
-**Project summary:** IssueDeck is an issue and task tracking application for
-small development teams, built entirely with the MERN stack (MongoDB,
-Express.js, React.js, Node.js, all in TypeScript). It provides JWT-based
-authentication, issue management with priorities, statuses, due dates and
-labels, assignment and ownership rules, comment threads, a statistics
-dashboard, and search/filter/sort/pagination across the issue list â€” with
-validated inputs, structured error handling and a 109-check automated
-verification suite (68 API tests including production CORS security
-regression, 24 UI tests, and a 17-step Playwright end-to-end walkthrough).
+**Project summary:** IssueDeck is an issue and task tracking application for small development teams, built with MongoDB, Express.js, React.js and Node.js using TypeScript. It provides JWT authentication, issue management, priorities, statuses, due dates, labels, assignments, comments, dashboard statistics, search, filtering, sorting and pagination.
 
-The README covers the project description, features, technologies,
-architecture, setup and run instructions, screenshots, the AI development
-experience with Code0, and known limitations. Additional documentation
-includes ARCHITECTURE.md, API_DOCUMENTATION.md, TESTING.md, CODE0_USAGE.md and
-IMPLEMENTATION_GUIDE.md.
+**Verification:** The original Linux development-environment records in `docs/TESTING.md` report 68 backend API tests, 24 frontend tests and 17 Playwright end-to-end checks passing (109 checks total). In the separate Windows copy verification, backend and frontend TypeScript checks and the backend TypeScript build passed. Windows Application Control blocked the local test runner and frontend production bundler from loading a Rollup native module, so those Windows test and frontend build runs could not be verified.
 
-**Note on the Code0 requirement:** the extension was downloaded from the
-Visual Studio Marketplace, installed into a VS Code extension host, activated
-and operated (commands invoked; the Frigga sign-in flow launched) â€” please see
-`docs/CODE0_USAGE.md` for the full record with evidence. The documented 3â€“5
-AI-assisted activities could not be completed in my development sandbox
-because Code0's assistant requires a Frigga account sign-in (or an OpenRouter
-key / signed-in coding-agent CLI) that the environment could not provide
-(verified as still pending on 2026-12-21: the chat reports "Sign in to
-CodeZeroâ€¦"). I have documented this honestly rather than claim completion,
-and prepared a concrete activity plan in the same document, to be filled with
-real interactions the moment sign-in is possible.
+The repository includes the README, screenshots, architecture documentation, API documentation, testing report, implementation guide and Code0 usage record.
 
-I understand every part of the implementation and would be glad to walk
-through the code, design decisions and test strategy in a discussion.
+**Code0 requirement:** The Code0 extension was downloaded, installed and activated in a VS Code extension host. Its commands were invoked and the Frigga sign-in flow was launched. However, the required 3-5 genuine AI-assisted development activities were not completed because account authentication was unavailable in the development environment. This remains an unresolved assessment requirement and is documented in `docs/CODE0_USAGE.md`. No activities have been fabricated or claimed as completed.
+
+I would be glad to explain the implementation, architecture and design decisions in a technical discussion.
 
 Thank you for reviewing my submission.
 
 Best regards,
+
 **VARSHITH REDDY**
 VARSHITHREDDYY6@GMAIL.COM
